@@ -15,8 +15,6 @@ def part1(barcodes: list[str]) -> int:
 def part2(barcodes: list[str]) -> int:
     # Build the 1 long barcode
     barcode = "".join(barcodes)
-    pad = len(barcode) * '?'
-    barcode += pad
 
     # Try every chunk size until we get a complete match
     for n in range(1, len(barcode)//2+1):
