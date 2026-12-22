@@ -17,7 +17,7 @@ def part2(barcodes: list[str]) -> int:
     barcode = "".join(barcodes)
 
     # Try every chunk size until we get a complete match
-    for n in range(1, len(barcode)//2+1):
+    for n in range(1, len(barcode)+1):
         subseqs = chunkify(barcode, n)
         if test_seq(subseqs):
             return n
